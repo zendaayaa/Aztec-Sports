@@ -2,7 +2,6 @@
 
 ## Project info
 
-**URL**: https://aztecsports.lovable.app
 
 If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
 
@@ -55,3 +54,4 @@ This project is built with:
 Yes, you can!
 
 To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+
